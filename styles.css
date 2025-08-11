@@ -1,0 +1,23 @@
+*{
+    box-sizing: border-box;
+}
+body{
+    height: 2000px;
+}
+.projects h5{
+    display: inline;
+}
+.project-image{
+    position: relative;
+}
+.project-img-txt{
+    position: absolute;
+    display: inline-block;
+    background-color: black;
+    color: white;
+    padding: 8px 16px;
+}
+.project-image img{
+    width: 100%;
+    height: auto;
+}
